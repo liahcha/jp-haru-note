@@ -1,0 +1,809 @@
+{
+  "id": "20261130",
+  "dateCompact": "20261130",
+  "dateTitle": "2026-11-30 (月)",
+  "yearMonth": "2026-11",
+  "yearMonthLabel": "2026년 11월",
+  "shortTopic": "AよりBのほうが～ · まし · 辞書形＋前に · た形＋あとで · ～てから 비교 · JLPT N4 D-6 총정리",
+  "tags": [
+    "#AよりBのほうが",
+    "#まし_그나마낫다",
+    "#辞書形_前に",
+    "#た形_あとで",
+    "#名詞_の前に_のあとで",
+    "#JLPT_N4_챌린지",
+    "#12月6日_JLPT_응원"
+  ],
+  "keyHighlights": [
+    {
+      "label": "핵심 문형 ① 비교 & 회화 표현",
+      "html": "<span class='hl-key'>AよりBのほうが～</span>(A보다 B가 더~) · <span class='hl-pill'>まし</span>(그나마 낫다) · <span class='hl-ok'>完璧な日本語</span>(완벽한 일본어)"
+    },
+    {
+      "label": "핵심 문형 ② 시간 순서 3종 세트",
+      "html": "<span class='hl-key'>사전형＋前に</span>(~하기 전에) · <span class='hl-key'>た形＋あとで</span>(~한 후에) · <span class='hl-pill'>명사＋の前に/のあとで</span>"
+    },
+    {
+      "label": "실전 대비 ③ JLPT N4 챌린지 & 응원",
+      "html": "빈칸·배열·스피킹 10문항 실전 연습 ／ 12월 6일(むいか) N4 시험 대비 <span class='hl-ok'>睡眠·体調を整える</span>"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-20261130-1",
+      "category": "비교 표현 & 실생활 회화",
+      "title": "AよりBのほうが～ (비교) · まし (그나마 낫다) · 完璧な～",
+      "formula": "<span class='jp'>A<span class='mem-key'>より</span> B<span class='mem-key'>のほうが</span> ～</span> ／ <span class='jp'><span class='mem-key'>完璧な</span>＋명사</span>",
+      "coreMeaning": "A보다 B가 더 ~해요 / まし = 완전히 좋은 건 아니지만 이전보다 조금 나음",
+      "patternSteps": [
+        {
+          "left": "① 비교 기본 (어제 vs 오늘)",
+          "right": "昨日より今日のほうが暖かいです",
+          "note": "어제보다 오늘이 더 따뜻해요"
+        },
+        {
+          "left": "② 나아진 상태 (まし)",
+          "right": "先週より今週のほうが少しましです",
+          "note": "지난주보다 이번 주가 조금 나아요"
+        },
+        {
+          "left": "③ な형용사 수식 (完璧な)",
+          "right": "完璧な日本語・完璧な発音・完璧な答え",
+          "note": "완벽한 일본어 · 완벽한 발음 · 완벽한 답"
+        }
+      ],
+      "memoryHook": "기준 뒤엔 'より', 주인공 뒤엔 'のほうが'! 'まし'는 '어제보단 낫네~' 할 때 딱!",
+      "description": "두 대상을 비교할 때는 'Aより Bのほうが ~(A보다 B가 더 ~)' 구문을 사용합니다. 특히 감기가 다 낫지는 않았지만 지난주보다 조금 괜찮아졌을 때는 'まし(그나마 낫다)'를 쓰면 매우 자연스럽습니다. '完璧(완벽)'은 な형용사이므로 명사를 꾸밀 때 '完璧な'가 됩니다.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>표현</th><th>구조/품사</th><th>예문</th><th>한국어 뜻</th></tr></thead><tbody><tr><td class=\"jp\"><strong>～より～のほうが</strong></td><td>비교 구문</td><td class=\"jp\"><ruby>昨日<rt>きのう</rt></ruby>より<ruby>今日<rt>きょう</rt></ruby>のほうが<ruby>体調<rt>たいちょう</rt></ruby>がいいです。</td><td>어제보다 오늘 컨디션이 더 좋아요.</td></tr><tr><td class=\"jp\"><strong>まし</strong></td><td>명사/な형용사적 용법</td><td class=\"jp\"><ruby>先週<rt>せんしゅう</rt></ruby>より<ruby>今週<rt>こんしゅう</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>しましです。</td><td>지난주보다 이번 주가 조금 나아요.</td></tr><tr><td class=\"jp\"><strong><ruby>完璧<rt>かんぺき</rt></ruby>な</strong></td><td>な형용사 + 명사</td><td class=\"jp\"><ruby>完璧<rt>かんぺき</rt></ruby>な<ruby>日本語<rt>にほんご</rt></ruby>です！</td><td>완벽한 일본어예요!</td></tr></tbody></table></div>",
+      "tip": "✏️ <strong>JLPT N4 챌린지 ④:</strong> <span class='jp'><ruby>昨日<rt>きのう</rt></ruby>より<ruby>今日<rt>きょう</rt></ruby>（<span class='mem-key'>の</span>）ほうが<ruby>寒<rt>さむ</rt></ruby>いです。</span> ('ほうが' 앞에는 반드시 조사 <strong>の</strong>가 들어갑니다!)",
+      "examples": [
+        {
+          "jp": "<ruby>完璧<rt>かんぺき</rt></ruby>な<ruby>日本語<rt>にほんご</rt></ruby>です！",
+          "ko": "완벽한 일본어예요!"
+        },
+        {
+          "jp": "<ruby>先週<rt>せんしゅう</rt></ruby>より<ruby>今週<rt>こんしゅう</rt></ruby>のほうが<ruby>少<rt>すこ</rt></ruby>し<span class='mem-key'>ましです</span>。",
+          "ko": "지난주보다 이번 주가 조금 나아요."
+        },
+        {
+          "jp": "<ruby>昨日<rt>きのう</rt></ruby>より<ruby>今日<rt>きょう</rt></ruby>のほうが<ruby>暖<rt>あたた</rt></ruby>かいです。",
+          "ko": "어제보다 오늘이 더 따뜻해요."
+        },
+        {
+          "jp": "<ruby>先週<rt>せんしゅう</rt></ruby>より<ruby>今週<rt>こんしゅう</rt></ruby>のほうが<ruby>忙<rt>いそが</rt></ruby>しいです。",
+          "ko": "지난주보다 이번 주가 더 바빠요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261130-2",
+      "category": "시간 순서 문형 ①",
+      "title": "辞書形＋前に (동사 사전형 + 前に : ~하기 전에)",
+      "formula": "동사 <span class='jp'><span class='mem-key'>辞書形(사전형)</span> + <span class='mem-key'>前に</span></span>",
+      "coreMeaning": "~하기 전에 (뒷문장이 과거형이어도 「前に」 앞 동사는 반드시 사전형!)",
+      "patternSteps": [
+        {
+          "left": "① 매일 습관 (현재형 결말)",
+          "right": "寝る前に、歯を磨きます",
+          "note": "자기 전에 이를 닦아요"
+        },
+        {
+          "left": "② 과거 일화 (과거형 결말)",
+          "right": "日本へ行く前に、日本語を勉強しました",
+          "note": "일본에 가기 전에 일본어를 공부했어요"
+        },
+        {
+          "left": "③ 핵심 규칙 체크",
+          "right": "行った前に (X) → 行く前に (O)",
+          "note": "시제는 맨 뒤 동사가 결정! 앞은 무조건 사전형"
+        }
+      ],
+      "memoryHook": "'前に' 앞은 과거든 현재든 무조건 '사전형(원형)'! (갔다 전에 X → 가기 전에 O)",
+      "description": "'~하기 전에'를 말할 때는 동사의 사전형(기본형) 뒤에 '前に'를 붙입니다. 한국어로 '일본에 가기 전에 공부했어요'처럼 뒷절이 과거('공부했다')라도, 앞의 '前に' 앞에는 절대 과거형(行った)을 쓰지 않고 항상 사전형(行く)을 쓰는 것이 시험에 자주 출제되는 핵심 포인트입니다.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>동사 사전형</th><th>+ 前に</th><th>문장</th><th>시제 주의</th></tr></thead><tbody><tr><td class=\"jp\"><ruby>寝<rt>ね</rt></ruby>る (자다)</td><td class=\"jp\"><strong><ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に</strong></td><td class=\"jp\"><ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>歯<rt>は</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>きます。</td><td>현재 습관 (뒤: 磨きます)</td></tr><tr><td class=\"jp\"><ruby>行<rt>い</rt></ruby>く (가다)</td><td class=\"jp\"><strong><ruby>行<rt>い</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に</strong></td><td class=\"jp\"><ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。</td><td>과거 시제여도 앞은 <strong>行く</strong>!</td></tr></tbody></table></div>",
+      "tip": "✏️ <strong>JLPT N4 챌린지 ①:</strong> <span class='jp'><ruby>日本<rt>にほん</rt></ruby>へ（<span class='mem-key'><ruby>行<rt>い</rt></ruby>く</span>）<ruby>前<rt>まえ</rt></ruby>に、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。</span>",
+      "examples": [
+        {
+          "jp": "<ruby>寝<rt>ね</rt></ruby>る<span class='mem-key'><ruby>前<rt>まえ</rt></ruby>に</span>、<ruby>歯<rt>は</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>きます。",
+          "ko": "자기 전에 이를 닦아요."
+        },
+        {
+          "jp": "<ruby>日本<rt>にほん</rt></ruby>へ<span class='mem-key'><ruby>行<rt>い</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に</span>、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。",
+          "ko": "일본에 가기 전에 일본어를 공부했어요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261130-3",
+      "category": "시간 순서 문형 ②",
+      "title": "た形＋あとで (동사 た形 + あとで : ~한 후에)",
+      "formula": "동사 <span class='jp'><span class='mem-key'>た形</span> + <span class='mem-key'>あとで</span></span>",
+      "coreMeaning": "~한 후에 (앞으로 할 일이라도 「あとで」 앞 동사는 반드시 た형!)",
+      "patternSteps": [
+        {
+          "left": "① 미래 계획 (장보기)",
+          "right": "仕事が終わったあとで、買い物に行きます",
+          "note": "일이 끝난 후에 장을 보러 가요"
+        },
+        {
+          "left": "② 미래 약속 (친구 만나기)",
+          "right": "仕事が終わったあとで、友達に会います",
+          "note": "일이 끝난 후에 친구를 만나요"
+        },
+        {
+          "left": "③ 핵심 규칙 체크",
+          "right": "終わるあとで (X) → 終わったあとで (O)",
+          "note": "앞으로 할 일이어도 앞은 무조건 た形!"
+        }
+      ],
+      "memoryHook": "'前に'는 사전형, 'あとで'는 た形! (그 일이 완료된 '뒤'니까 과거형 た形!)",
+      "description": "'~한 후에'를 뜻하는 'あとで'는 앞서 배운 '前に'와 정반대로, 뒷절이 아직 일어나지 않은 미래의 일이라도 'あとで' 앞의 동사는 항상 'た形'을 사용합니다. '일이 끝난(완료된) 뒤의 시점'을 기준으로 삼기 때문입니다.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>동사 원형</th><th>た形 + あとで</th><th>예문</th><th>한국어 뜻</th></tr></thead><tbody><tr><td class=\"jp\"><ruby>終<rt>お</rt></ruby>わる</td><td class=\"jp\"><strong><ruby>終<rt>お</rt></ruby>わったあとで</strong></td><td class=\"jp\"><ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったあとで、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。</td><td>일이 끝난 후에 장을 보러 가요.</td></tr><tr><td class=\"jp\"><ruby>終<rt>お</rt></ruby>わる</td><td class=\"jp\"><strong><ruby>終<rt>お</rt></ruby>わったあとで</strong></td><td class=\"jp\">JLPTの<ruby>試験<rt>しけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったあとで、<ruby>何<rt>なに</rt></ruby>をするつもりですか？</td><td>JLPT 시험이 끝난 후에 무엇을 할 생각인가요?</td></tr></tbody></table></div>",
+      "tip": "✏️ <strong>JLPT N4 챌린지 ②:</strong> <span class='jp'><ruby>仕事<rt>しごと</rt></ruby>が（<span class='mem-key'><ruby>終<rt>お</rt></ruby>わった</span>）あとで、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>います。</span>",
+      "examples": [
+        {
+          "jp": "<ruby>仕事<rt>しごと</rt></ruby>が<span class='mem-key'><ruby>終<rt>お</rt></ruby>わったあとで</span>、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+          "ko": "일이 끝난 후에 장을 보러 가요."
+        },
+        {
+          "jp": "<ruby>仕事<rt>しごと</rt></ruby>が<span class='mem-key'><ruby>終<rt>お</rt></ruby>わったあとで</span>、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>います。",
+          "ko": "일이 끝난 후에 친구를 만나요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261130-4",
+      "category": "문법 비교 & 명사 접속",
+      "title": "「～てから」 vs 「～たあとで」 차이 & 명사＋の前に／のあとで",
+      "formula": "<span class='jp'>～<span class='mem-key'>てから</span></span>(행동 순서) vs <span class='jp'>～<span class='mem-key'>たあとで</span></span>(끝난 시점) ／ <span class='jp'>명사 + <span class='mem-key'>の</span>前に/あとで</span>",
+      "coreMeaning": "두 표현 모두 바꿔 쓸 수 있는 경우가 많으며, 명사 뒤에는 「の」를 붙여 연결!",
+      "patternSteps": [
+        {
+          "left": "① ～てから (순서 강조)",
+          "right": "晩ご飯を食べてから、薬を飲みます",
+          "note": "행동의 선후 순서를 강조 (반드시 '바로 다음'은 아님)"
+        },
+        {
+          "left": "② ～たあとで (시점 초점)",
+          "right": "仕事が終わったあとで、買い物に行きます",
+          "note": "행동이 끝난 이후의 시점에 초점"
+        },
+        {
+          "left": "③ 명사 접속 (명사 + の)",
+          "right": "食事の前に ・ 食事のあとで ・ レッスンのあとで",
+          "note": "명사에는 반드시 조사 'の'를 붙임!"
+        }
+      ],
+      "memoryHook": "동사는 [사전형+前に / た形+あとで / て形+から], 명사는 무조건 [명사 + の + 前に/あとで]!",
+      "description": "'～てから'는 행동의 순서를 강조하고, '～たあとで'는 어떤 일이 끝난 이후 시점에 초점을 맞춥니다. 일상 회화에서는 의미가 매우 비슷해 서로 바꿔 쓸 수 있는 경우가 많습니다. 단, '～てから'가 반드시 '직후(바로 다음에)'만을 뜻하는 것은 아닙니다. 또한 '食事(식사)', 'レッスン(레슨)' 같은 명사가 올 때는 '명사 + の前に / のあとで' 형태가 됩니다.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>접속 대상</th><th>～전에</th><th>～후에</th><th>예시</th></tr></thead><tbody><tr><td><strong>동사</strong></td><td class=\"jp\">사전형 + 前に</td><td class=\"jp\">た形 + あとで / て形 + から</td><td class=\"jp\"><ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に / <ruby>食<rt>た</rt></ruby>べたあとで / <ruby>食<rt>た</rt></ruby>べてから</td></tr><tr><td><strong>명사</strong></td><td class=\"jp\">명사 + <strong>の</strong>前に</td><td class=\"jp\">명사 + <strong>の</strong>あとで</td><td class=\"jp\"><ruby>食事<rt>しょくじ</rt></ruby><strong>の</strong><ruby>前<rt>まえ</rt></ruby>に / <ruby>食事<rt>しょくじ</rt></ruby><strong>の</strong>あとで / レッスン<strong>の</strong>あとで</td></tr></tbody></table></div>",
+      "tip": "⚠️ <strong>주의 포인트:</strong> 「～てから」는 앞일과 뒷일의 순서를 나타낼 뿐, 반드시 '바로 직후'를 의미하는 것은 아닙니다.",
+      "examples": [
+        {
+          "jp": "<ruby>晩<rt>ばん</rt></ruby>ご飯を<span class='mem-key'><ruby>食<rt>た</rt></ruby>べてから</span>、<ruby>薬<rt>くすり</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。",
+          "ko": "저녁을 먹고 나서 약을 먹어요."
+        },
+        {
+          "jp": "<ruby>食事<rt>しょくじ</rt></ruby><span class='mem-key'>の<ruby>前<rt>まえ</rt></ruby>に</span>、<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います。",
+          "ko": "식사 전에 손을 씻어요."
+        },
+        {
+          "jp": "<ruby>食事<rt>しょくじ</rt></ruby><span class='mem-key'>のあとで</span>、コーヒーを<ruby>飲<rt>の</rt></ruby>みます。",
+          "ko": "식사 후에 커피를 마셔요."
+        },
+        {
+          "jp": "レッスン<span class='mem-key'>のあとで</span>、オフィスへ<ruby>行<rt>い</rt></ruby>きます。",
+          "ko": "레슨 후에 사무실에 가요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261130-5",
+      "category": "실전 연습 문제",
+      "title": "✏️ JLPT N4 챌린지! (빈칸 ①~⑥ · 문장 배열 ⑦⑧ · 스피킹 ⑨⑩)",
+      "formula": "핵심 문형 6종 실전 적용 + <span class='jp'><span class='mem-key'>文の並べ替え</span></span> + 스피킹",
+      "coreMeaning": "지금까지 배운 N4 문형을 객관식·배열·말하기 문제로 완벽히 점검하기",
+      "patternSteps": [
+        {
+          "left": "①~④ 오늘의 핵심",
+          "right": "行く前に / 終わったあとで / 食べてから / 今日のほうが",
+          "note": "동사 활용형과 조사 の 정확히 고르기"
+        },
+        {
+          "left": "⑤~⑥ 지난 복습",
+          "right": "受けています (습관) / 寝たほうがいいです (조언)",
+          "note": "반복 습관 ～ています & 조언 ～たほうがいい"
+        },
+        {
+          "left": "⑦~⑧ 문장 배열 정답",
+          "right": "寝る前に日本語を勉強します / 仕事が終わってから彼氏に会います",
+          "note": "시간 절(～前に / ～てから)이 문장 앞쪽에 위치!"
+        }
+      ],
+      "memoryHook": "배열 문제 풀 때는 [주어/시간절(～前に·～てから)] 먼저 세우고, [목적어 + 동사]를 뒤에!",
+      "description": "HARU 선생님이 JLPT N4 대비용으로 내주신 10가지 실전 체크 문제입니다. ①~⑥ 빈칸 문제는 문법 퀴즈 탭에서도 바로 풀어볼 수 있으며, ⑦·⑧ 배열 문제와 ⑨·⑩ 스피킹 질문도 소리 내어 직접 문장을 만들어 보세요.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>문항</th><th>유형</th><th>완성 정답 / 모범 답변</th></tr></thead><tbody><tr><td>⑦</td><td>문장 배열</td><td class=\"jp\"><strong><ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。</strong></td></tr><tr><td>⑧</td><td>문장 배열</td><td class=\"jp\"><strong><ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってから<ruby>彼氏<rt>かれし</rt></ruby>に<ruby>会<rt>あ</rt></ruby>います。</strong></td></tr><tr><td>⑨</td><td>스피킹</td><td class=\"jp\"><ruby>毎日<rt>まいにち</rt></ruby>、<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をしますか？ (예: <ruby>歯<rt>は</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>いて、<ruby>薬<rt>くすり</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。)</td></tr><tr><td>⑩</td><td>스피킹</td><td class=\"jp\">JLPTの<ruby>試験<rt>しけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったあとで、<ruby>何<rt>なに</rt></ruby>をするつもりですか？ (예: <ruby>彼氏<rt>かれし</rt></ruby>とデートをするつもりです！)</td></tr></tbody></table></div>",
+      "tip": "🗣️ <strong>스피킹 팁:</strong> ⑩번 질문에는 지난 시간에 배운 <span class='jp'>「～たあとで、～つもりです」</span>를 조합해서 대답해 보세요!",
+      "examples": [
+        {
+          "jp": "<ruby>寝<rt>ね</rt></ruby>る<span class='mem-key'><ruby>前<rt>まえ</rt></ruby>に</span><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+          "ko": "자기 전에 일본어를 공부해요."
+        },
+        {
+          "jp": "<ruby>仕事<rt>しごと</rt></ruby>が<span class='mem-key'><ruby>終<rt>お</rt></ruby>わってから</span><ruby>彼氏<rt>かれし</rt></ruby>に<ruby>会<rt>あ</rt></ruby>います。",
+          "ko": "일이 끝나고 나서 남자 친구를 만나요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261130-6",
+      "category": "선생님 응원 메시지 & 핵심 어휘",
+      "title": "💌 12월 6일(むいか) JLPT N4 시험 응원 & 고급 어휘",
+      "formula": "<span class='jp'>12<ruby>月<rt>がつ</rt></ruby>6<ruby>日<rt>むいか</rt></ruby></span> ／ <span class='jp'><ruby>体調<rt>たいちょう</rt></ruby>を<span class='mem-key'><ruby>整<rt>ととの</rt></ruby>えて</span></span> ／ <span class='jp'><ruby>実力<rt>じつりょく</rt></ruby>を<span class='mem-key'><ruby>発揮<rt>はっき</rt></ruby>する</span></span>",
+      "coreMeaning": "충분히 자며 컨디션을 조절해, 시험 당일 자신감을 갖고 실력을 마음껏 발휘하세요!",
+      "patternSteps": [
+        {
+          "left": "① 안심 & 시험일",
+          "right": "体調がよくなったと聞いて、安心しました",
+          "note": "몸 상태가 좋아졌다는 말을 듣고 안심했어요 (12월 6일=むいか)"
+        },
+        {
+          "left": "② 시험 전 컨디션 관리",
+          "right": "睡眠をしっかり取って、体調を整えてくださいね",
+          "note": "수면을 충분히 취하고 컨디션을 조절하세요"
+        },
+        {
+          "left": "③ 당일 실력 발휘 응원",
+          "right": "自信を持って試験に臨めるよう、応援しています",
+          "note": "자신감을 갖고 시험에 임할 수 있도록 응원해요"
+        }
+      ],
+      "memoryHook": "수면 취하기(睡眠を取る) → 컨디션 조절(体調を整える) → 당일 실력 발휘(当日·発揮する)!",
+      "description": "12월 6일 JLPT N4 시험을 일주일 앞두고 HARU 선생님이 보내주신 따뜻한 응원 메시지입니다. 메시지 속에 '一生懸命(열심히)', '睡眠(수면)', '整える(조절하다/정돈하다)', '当日(당일)', '発揮する(발휘하다)', '自信を持つ(자신감을 갖다)' 등 N4~N3급 핵심 어휘들이 가득 담겨 있으니 소리 내어 읽으며 익혀두세요.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>응원 어휘</th><th>읽기</th><th>뜻</th></tr></thead><tbody><tr><td class=\"jp\"><ruby>一生懸命<rt>いっしょうけんめい</rt></ruby></td><td>いっしょうけんめい</td><td>열심히</td></tr><tr><td class=\"jp\"><ruby>睡眠<rt>すいみん</rt></ruby>を<ruby>取<rt>と</rt></ruby>る</td><td>すいみんをとる</td><td>수면을 취하다(잠을 자다)</td></tr><tr><td class=\"jp\"><ruby>体調<rt>たいちょう</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>える</td><td>たいちょうをととのえる</td><td>컨디션을 조절하다</td></tr><tr><td class=\"jp\"><ruby>当日<rt>とうじつ</rt></ruby> / <ruby>発揮<rt>はっき</rt></ruby>する</td><td>とうじつ / はっきする</td><td>당일 / 발휘하다</td></tr><tr><td class=\"jp\"><ruby>自信<rt>じしん</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>臨<rt>のぞ</rt></ruby>む</td><td>じしんをもってのぞむ</td><td>자신감을 갖고 임하다</td></tr></tbody></table></div>",
+      "tip": "🌸 <strong>선생님의 한마디:</strong> 「<ruby>今日<rt>きょう</rt></ruby>もありがとうございました。よい<ruby>一日<rt>いちにち</rt></ruby>を！」 — 12월 6일 JLPT N4 합격 화이팅! 💪",
+      "examples": [
+        {
+          "jp": "<ruby>先週<rt>せんしゅう</rt></ruby>より<ruby>体調<rt>たいちょう</rt></ruby>がよくなったと<ruby>聞<rt>き</rt></ruby>いて、<span class='mem-key'><ruby>安心<rt>あんしん</rt></ruby>しました</span>。",
+          "ko": "지난주보다 몸 상태가 좋아졌다는 이야기를 듣고 마음이 놓였어요."
+        },
+        {
+          "jp": "<ruby>睡眠<rt>すいみん</rt></ruby>をしっかり<ruby>取<rt>と</rt></ruby>って、<span class='mem-key'><ruby>体調<rt>たいちょう</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>えてくださいね</span>。",
+          "ko": "충분히 자면서 컨디션을 잘 조절하세요."
+        },
+        {
+          "jp": "<ruby>試験<rt>しけん</rt></ruby><ruby>当日<rt>とうじつ</rt></ruby>は<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いて、<span class='mem-key'><ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>発揮<rt>はっき</rt></ruby>できますように</span>！",
+          "ko": "시험 당일에는 긴장하지 말고 실력을 마음껏 발휘할 수 있기를 바라요!"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "完璧",
+      "reading": "かんぺき",
+      "row": "か",
+      "category": "な형용사·칭찬",
+      "meaning": "완벽함, 완벽하다",
+      "exampleJp": "<ruby>完璧<rt>かんぺき</rt></ruby>な<ruby>日本語<rt>にほんご</rt></ruby>です！",
+      "exampleKo": "완벽한 일본어예요!"
+    },
+    {
+      "word": "発音",
+      "reading": "はつおん",
+      "row": "は",
+      "category": "학습·언어",
+      "meaning": "발음",
+      "exampleJp": "<ruby>完璧<rt>かんぺき</rt></ruby>な<ruby>発音<rt>はつおん</rt></ruby>ですね。",
+      "exampleKo": "완벽한 발음이네요."
+    },
+    {
+      "word": "答え",
+      "reading": "こたえ",
+      "row": "か",
+      "category": "학습·시험",
+      "meaning": "답, 정답",
+      "exampleJp": "<ruby>正<rt>ただ</rt></ruby>しい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>びましょう。",
+      "exampleKo": "올바른 답을 고릅시다."
+    },
+    {
+      "word": "先週",
+      "reading": "せんしゅう",
+      "row": "さ",
+      "category": "시간",
+      "meaning": "지난주",
+      "exampleJp": "<ruby>先週<rt>せんしゅう</rt></ruby>より<ruby>今週<rt>こんしゅう</rt></ruby>のほうが<ruby>忙<rt>いそが</rt></ruby>しいです。",
+      "exampleKo": "지난주보다 이번 주가 더 바빠요."
+    },
+    {
+      "word": "今週",
+      "reading": "こんしゅう",
+      "row": "か",
+      "category": "시간",
+      "meaning": "이번 주",
+      "exampleJp": "<ruby>先週<rt>せんしゅう</rt></ruby>より<ruby>今週<rt>こんしゅう</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>しましです。",
+      "exampleKo": "지난주보다 이번 주가 조금 나아요."
+    },
+    {
+      "word": "まし",
+      "reading": "まし",
+      "row": "ま",
+      "category": "비교·회화",
+      "meaning": "그나마 낫다, (이전보다) 좀 낫다",
+      "exampleJp": "<ruby>先週<rt>せんしゅう</rt></ruby>より<ruby>今週<rt>こんしゅう</rt></ruby>のほうが<ruby>少<rt>すこ</rt></ruby>しましです。",
+      "exampleKo": "지난주보다 이번 주가 조금 나아요."
+    },
+    {
+      "word": "暖かい",
+      "reading": "あたたかい",
+      "row": "あ",
+      "category": "い형용사·날씨",
+      "meaning": "따뜻하다",
+      "exampleJp": "<ruby>昨日<rt>きのう</rt></ruby>より<ruby>今日<rt>きょう</rt></ruby>のほうが<ruby>暖<rt>あたた</rt></ruby>かいです。",
+      "exampleKo": "어제보다 오늘이 더 따뜻해요."
+    },
+    {
+      "word": "忙しい",
+      "reading": "いそがしい",
+      "row": "あ",
+      "category": "い형용사·일상",
+      "meaning": "바쁘다",
+      "exampleJp": "<ruby>先週<rt>せんしゅう</rt></ruby>より<ruby>今週<rt>こんしゅう</rt></ruby>のほうが<ruby>忙<rt>いそが</rt></ruby>しいです。",
+      "exampleKo": "지난주보다 이번 주가 더 바빠요."
+    },
+    {
+      "word": "体調",
+      "reading": "たいちょう",
+      "row": "た",
+      "category": "건강",
+      "meaning": "몸 상태, 컨디션",
+      "exampleJp": "<ruby>昨日<rt>きのう</rt></ruby>より<ruby>今日<rt>きょう</rt></ruby>のほうが<ruby>体調<rt>たいちょう</rt></ruby>がいいです。",
+      "exampleKo": "어제보다 오늘 컨디션이 더 좋아요."
+    },
+    {
+      "word": "歯を磨く",
+      "reading": "はをみがく",
+      "row": "は",
+      "category": "생활·동사",
+      "meaning": "이를 닦다, 양치하다",
+      "exampleJp": "<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>歯<rt>は</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>きます。",
+      "exampleKo": "자기 전에 이를 닦아요."
+    },
+    {
+      "word": "買い物",
+      "reading": "かいもの",
+      "row": "か",
+      "category": "일상·명사",
+      "meaning": "쇼핑, 장보기",
+      "exampleJp": "<ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったあとで、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+      "exampleKo": "일이 끝난 후에 장을 보러 가요."
+    },
+    {
+      "word": "食事",
+      "reading": "しょくじ",
+      "row": "さ",
+      "category": "생활·명사",
+      "meaning": "식사",
+      "exampleJp": "<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に／<ruby>食事<rt>しょくじ</rt></ruby>のあとで",
+      "exampleKo": "식사 전에 / 식사 후에"
+    },
+    {
+      "word": "並べる",
+      "reading": "ならべる",
+      "row": "な",
+      "category": "동사 (2그룹)",
+      "meaning": "나열하다, 배열하다 (並べ替え: 순서 배열)",
+      "exampleJp": "<ruby>正<rt>ただ</rt></ruby>しい<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>並<rt>なら</rt></ruby>べましょう。",
+      "exampleKo": "올바른 순서로 배열해 봅시다."
+    },
+    {
+      "word": "安心する",
+      "reading": "あんしんする",
+      "row": "あ",
+      "category": "감정·동사",
+      "meaning": "안심하다, 마음이 놓이다",
+      "exampleJp": "<ruby>体調<rt>たいちょう</rt></ruby>がよくなったと<ruby>聞<rt>き</rt></ruby>いて、<ruby>安心<rt>あんしん</rt></ruby>しました。",
+      "exampleKo": "몸 상태가 좋아졌다는 말을 듣고 마음이 놓였어요."
+    },
+    {
+      "word": "一生懸命",
+      "reading": "いっしょうけんめい",
+      "row": "あ",
+      "category": "부사·노력",
+      "meaning": "열심히, 온 힘을 다해",
+      "exampleJp": "<ruby>今<rt>いま</rt></ruby>まで<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>してきましたね。",
+      "exampleKo": "그동안 정말 열심히 공부해 왔지요."
+    },
+    {
+      "word": "睡眠",
+      "reading": "すいみん",
+      "row": "さ",
+      "category": "건강",
+      "meaning": "수면, 잠",
+      "exampleJp": "<ruby>睡眠<rt>すいみん</rt></ruby>をしっかり<ruby>取<rt>と</rt></ruby>ってくださいね。",
+      "exampleKo": "수면을 충분히 취하세요."
+    },
+    {
+      "word": "整える",
+      "reading": "ととのえる",
+      "row": "た",
+      "category": "동사 (2그룹)",
+      "meaning": "조절하다, 정돈하다",
+      "exampleJp": "<ruby>体調<rt>たいちょう</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>えてくださいね。",
+      "exampleKo": "컨디션을 잘 조절하세요."
+    },
+    {
+      "word": "当日",
+      "reading": "とうじつ",
+      "row": "た",
+      "category": "시간·시험",
+      "meaning": "당일",
+      "exampleJp": "<ruby>試験<rt>しけん</rt></ruby><ruby>当日<rt>とうじつ</rt></ruby>は<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いてくださいね。",
+      "exampleKo": "시험 당일에는 침착하게 임하세요."
+    },
+    {
+      "word": "発揮する",
+      "reading": "はっきする",
+      "row": "は",
+      "category": "동사 (3그룹)",
+      "meaning": "발휘하다",
+      "exampleJp": "<ruby>実力<rt>じつりょく</rt></ruby>を<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>発揮<rt>はっき</rt></ruby>できますように！",
+      "exampleKo": "실력을 충분히 발휘할 수 있기를 바라요!"
+    },
+    {
+      "word": "自信",
+      "reading": "じしん",
+      "row": "さ",
+      "category": "마음·감정",
+      "meaning": "자신감",
+      "exampleJp": "<ruby>自信<rt>じしん</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>試験<rt>しけん</rt></ruby>に<ruby>臨<rt>のぞ</rt></ruby>んでください。",
+      "exampleKo": "자신감을 가지고 시험에 임하세요."
+    }
+  ],
+  "grammarQuiz": [
+    {
+      "question": "1. [JLPT N4 챌린지 ① · ～前に] 괄호 안에 들어갈 올바른 답을 고르세요.\n「日本へ（　）前に、日本語を勉強しました。」",
+      "options": [
+        "行った",
+        "行って",
+        "行く",
+        "行きます"
+      ],
+      "answerIndex": 2,
+      "explanation": "뒷절이 과거형(勉強しました)이라도 「前に」 앞에는 항상 동사 사전형(行く)이 옵니다."
+    },
+    {
+      "question": "2. [JLPT N4 챌린지 ② · ～あとで] 괄호 안에 들어갈 올바른 답을 고르세요.\n「仕事が（　）あとで、友達に会います。」",
+      "options": [
+        "終わる",
+        "終わった",
+        "終わって",
+        "終わります"
+      ],
+      "answerIndex": 1,
+      "explanation": "앞으로 할 일이라도 「あとで」 앞에는 항상 동사 た형(終わった)이 옵니다."
+    },
+    {
+      "question": "3. [JLPT N4 챌린지 ③ · ～てから] 괄호 안에 들어갈 올바른 답을 고르세요.\n「晩ご飯を（　）から、薬を飲みました。」",
+      "options": [
+        "食べる",
+        "食べた",
+        "食べます",
+        "食べて"
+      ],
+      "answerIndex": 3,
+      "explanation": "'~하고 나서'를 뜻하는 「～てから」 앞에는 동사 て형(食べて)이 옵니다."
+    },
+    {
+      "question": "4. [JLPT N4 챌린지 ④ · 비교 표현] 괄호 안에 들어갈 올바른 조사를 고르세요.\n「昨日より今日（　）ほうが寒いです。」",
+      "options": [
+        "の",
+        "に",
+        "を",
+        "で"
+      ],
+      "answerIndex": 0,
+      "explanation": "비교 구문 「AよりBのほうが～」에서 「ほうが」 앞에는 명사를 연결하는 조사 「の」가 옵니다."
+    },
+    {
+      "question": "5. [JLPT N4 챌린지 ⑤ · 반복 습관 ～ています] 괄호 안에 들어갈 올바른 답을 고르세요.\n「週に1、2回、日本語の授業を（　）。」",
+      "options": [
+        "受けてあります",
+        "受けています",
+        "受けてください",
+        "受けてしまいます"
+      ],
+      "answerIndex": 1,
+      "explanation": "일주일에 한두 번처럼 반복되는 습관은 「て형 + います(受けています)」로 표현합니다."
+    },
+    {
+      "question": "6. [JLPT N4 챌린지 ⑥ · 조언 ～たほうがいいです] 괄호 안에 들어갈 올바른 답을 고르세요.\n「風邪をひいたので、今日は早く（　）ほうがいいです。」",
+      "options": [
+        "寝て",
+        "寝ます",
+        "寝た",
+        "寝ました"
+      ],
+      "answerIndex": 2,
+      "explanation": "긍정 조언('~하는 편이 좋아요')은 동사 た형 + 「ほうがいいです」(寝たほうがいいです)입니다."
+    },
+    {
+      "question": "7. [JLPT N4 챌린지 ⑦ · 문장 배열] 보기의 단어를 올바른 순서로 배열한 것은?\n「日本語を ／ 前に ／ 寝る ／ 勉強します」",
+      "options": [
+        "寝る前に日本語を勉強します。",
+        "日本語を前に寝る勉強します。",
+        "勉強します前に寝る日本語を。",
+        "寝る日本語を前に勉強します。"
+      ],
+      "answerIndex": 0,
+      "explanation": "'자기 전에(寝る前に) 일본어를(日本語を) 공부해요(勉強します)' 순서가 자연스럽습니다."
+    },
+    {
+      "question": "8. [JLPT N4 챌린지 ⑧ · 문장 배열] 보기의 단어를 올바른 순서로 배열한 것은?\n「彼氏に ／ 終わって ／ 仕事が ／ から ／ 会います」",
+      "options": [
+        "仕事が終わってから彼氏に会います。",
+        "彼氏に仕事が終わってから会います。",
+        "終わってから仕事が彼氏に会います。",
+        "仕事がから終わって彼氏に会います。"
+      ],
+      "answerIndex": 0,
+      "explanation": "'일이 끝나고 나서(仕事が終わってから) 남자 친구를 만나요(彼氏に会います)'가 올바른 순서입니다."
+    },
+    {
+      "question": "9. [명사 접속 · の前に / のあとで] '식사 전에 손을 씻고, 레슨 후에 사무실에 가요'를 바르게 표현한 것은?",
+      "options": [
+        "食事の前に手を洗って、レッスンのあとでオフィスへ行きます。",
+        "食事前に手を洗って、レッスンあとでオフィスへ行きます。",
+        "食事てから手を洗って、レッスンたあとでオフィスへ行きます。",
+        "食事の前に手を洗って、レッスンからあとでオフィスへ行きます。"
+      ],
+      "answerIndex": 0,
+      "explanation": "명사(食事, レッスン) 뒤에는 반드시 조사 「の」를 붙여 「食事の前に」, 「レッスンのあとで」라고 합니다."
+    },
+    {
+      "question": "10. [문법 비교 & 회화] '지난주보다 이번 주가 조금 나아요 / 완벽한 일본어예요'가 바르게 짝지어진 것은?",
+      "options": [
+        "先週より今週のほうが少しましです。／ 完璧な日本語です。",
+        "先週から今週のほうが少しよくです。／ 完璧の日本語です。",
+        "先週より今週が少しましてです。／ 完璧だ日本語です。",
+        "今週より先週のほうが少しましです。／ 完璧な日本語です。"
+      ],
+      "answerIndex": 0,
+      "explanation": "비교 기준은 「～より」, '그나마 낫다'는 「ましです」, な형용사 「完璧」의 명사 수식은 「完璧な」입니다."
+    }
+  ],
+  "vocabQuiz": [
+    {
+      "question": "1. '완벽함'을 뜻하는 한자 「完璧」의 올바른 히라가나 읽기는?",
+      "options": [
+        "かんぺき",
+        "かんぜん",
+        "あんしん",
+        "じしん"
+      ],
+      "answerIndex": 0,
+      "explanation": "'完璧'은 'かんぺき(완벽)'라고 읽습니다."
+    },
+    {
+      "question": "2. '완전히 좋은 것은 아니지만 이전보다 그나마 낫다'를 뜻하는 표현은?",
+      "options": [
+        "まし",
+        "むり",
+        "ずっと",
+        "もっと"
+      ],
+      "answerIndex": 0,
+      "explanation": "'先週より今週のほうが少しましです'처럼 '그나마 낫다'는 'まし'라고 합니다."
+    },
+    {
+      "question": "3. '발음'을 뜻하는 한자 「発音」의 올바른 히라가나 읽기는?",
+      "options": [
+        "はつおん",
+        "はっおん",
+        "はつこえ",
+        "ほつおん"
+      ],
+      "answerIndex": 0,
+      "explanation": "'発音'은 'はつおん(발음)'이라고 읽습니다."
+    },
+    {
+      "question": "4. '몸 상태, 컨디션'을 뜻하는 한자 「体調」의 올바른 히라가나 읽기는?",
+      "options": [
+        "たいちょう",
+        "たいじゅう",
+        "けんこう",
+        "びょうき"
+      ],
+      "answerIndex": 0,
+      "explanation": "'体調'은 'たいちょう(몸 상태, 컨디션)'라고 읽습니다."
+    },
+    {
+      "question": "5. '따뜻하다'를 뜻하는 형용사 「暖かい」의 올바른 읽기는?",
+      "options": [
+        "あたたかい",
+        "すずしい",
+        "いそがしい",
+        "あつい"
+      ],
+      "answerIndex": 0,
+      "explanation": "'暖かい'는 'あたたかい(따뜻하다)'라고 읽습니다."
+    },
+    {
+      "question": "6. '이를 닦다'를 뜻하는 표현 「歯を磨く」의 올바른 읽기는?",
+      "options": [
+        "はをみがく",
+        "てをあらう",
+        "かおをあらう",
+        "めをあける"
+      ],
+      "answerIndex": 0,
+      "explanation": "'歯(は: 이)' + '磨く(みがく: 닦다)' → 'はをみがく'입니다."
+    },
+    {
+      "question": "7. '식사'를 뜻하는 한자 「食事」의 올바른 읽기는?",
+      "options": [
+        "しょくじ",
+        "かいもの",
+        "しごと",
+        "じゅぎょう"
+      ],
+      "answerIndex": 0,
+      "explanation": "'食事'는 'しょくじ(식사)'라고 읽습니다."
+    },
+    {
+      "question": "8. '안심하다, 마음이 놓이다'를 뜻하는 「安心する」의 읽기는?",
+      "options": [
+        "あんしんする",
+        "じしんする",
+        "あんぜんする",
+        "しんぱいする"
+      ],
+      "answerIndex": 0,
+      "explanation": "'安心'은 'あんしん(안심)'이라고 읽습니다."
+    },
+    {
+      "question": "9. '열심히'를 뜻하는 표현 「一生懸命」의 올바른 읽기는?",
+      "options": [
+        "いっしょうけんめい",
+        "いっしょうめい",
+        "いちばん",
+        "とうじつ"
+      ],
+      "answerIndex": 0,
+      "explanation": "'一生懸命'은 'いっしょうけんめい(열심히)'라고 읽습니다."
+    },
+    {
+      "question": "10. '(컨디션 등을) 조절하다'와 '(실력을) 발휘하다'가 바르게 짝지어진 것은?",
+      "options": [
+        "整える(ととのえる) ・ 発揮する(はっきする)",
+        "整える(そろえる) ・ 発揮する(はきする)",
+        "覚える(おぼえる) ・ 安心する(あんしんする)",
+        "磨く(みがく) ・ 並べる(ならべる)"
+      ],
+      "answerIndex": 0,
+      "explanation": "体調を整える(ととのえる: 조절하다), 実力を発揮する(はっきする: 발휘하다)입니다."
+    }
+  ],
+  "reviewQuiz": [
+    {
+      "sourceTag": "🔥 11/27 최신 오답 클리닉 1 (11/26 문법Q3 · Q6 오답) · ～ので",
+      "question": "1. [11/26 오답 복습] '약을 먹었으니까 나아질 것 같아요 / 감기에 걸려서 약을 먹었어요'에 공통으로 들어갈 접속 표현과 올바른 문장은?",
+      "options": [
+        "薬を飲んだので、よくなると思います。／ 風邪をひいたので、薬を飲みました。",
+        "薬を飲んだまで、よくなると思います。／ 風邪をひくので、薬を飲みました。",
+        "薬を飲んだながら、よくなると思います。／ 風邪をひいてので、薬を飲みました。",
+        "薬を飲んだので、よくなると思います。／ 風邪をひきますので、薬を飲みました。"
+      ],
+      "answerIndex": 0,
+      "explanation": "11/27 풀이에서 틀리셨던 11/26 문법Q3·Q6 포인트입니다! 과거 이유·원인은 동사 た형 + 「ので」(飲んだので / ひいたので)로 연결합니다."
+    },
+    {
+      "sourceTag": "🔥 11/27 최신 오답 클리닉 2 (11/26 단어Q6 · Q10 오답) · びっくりする · よくなる",
+      "question": "2. [11/26 단어 오답 복습] '깜짝 놀라다'와 '(병이) 나아지다, 좋아지다'가 바르게 짝지어진 것은?",
+      "options": [
+        "びっくりする ・ よくなる",
+        "ゆっくりする ・ おわる",
+        "むりをする ・ よくなる",
+        "びっくりする ・ だす"
+      ],
+      "answerIndex": 0,
+      "explanation": "11/27 11/26 단어Q6·Q10 오답 포인트입니다! 'びっくりしました！(깜짝 놀랐어요!)', 'よくなると思います(나아질 것 같아요)'."
+    },
+    {
+      "sourceTag": "🔥 11/27 최신 오답 클리닉 3 (11/24 문법Q5 오답) · ～みたいです",
+      "question": "3. [11/24 문법 오답 복습] 회화에서 '~인 것 같아요'를 조금 캐주얼하게 표현하는 '감기에 걸린 것 같아요' 문장은?",
+      "options": [
+        "風邪をひいたみたいです。",
+        "風邪をひいてみたいです。",
+        "風邪をひくみたいです。",
+        "風邪をひいたようですか。"
+      ],
+      "answerIndex": 0,
+      "explanation": "11/27 11/24 문법Q5 오답 포인트입니다! 이미 감기에 걸린 것 같을 때는 보통형 과거 「ひいた + みたいです」를 씁니다. (ひいてみたい=~해 보고 싶다)"
+    },
+    {
+      "sourceTag": "🔥 11/27 최신 오답 클리닉 4 (11/24 단어Q2 · Q6 오답) · 流行 · 順番",
+      "question": "4. [11/24 단어 오답 복습] '유행'을 뜻하는 「流行」과 '순서'를 뜻하는 「順番」의 히라가나 읽기가 바른 것은?",
+      "options": [
+        "りゅうこう ・ じゅんばん",
+        "りゅうぎょう ・ じゅんぱん",
+        "ゆうこう ・ じゅんばん",
+        "りゅうこう ・ しゅんばん"
+      ],
+      "answerIndex": 0,
+      "explanation": "11/27 11/24 단어Q2·Q6 오답 포인트입니다! 流行(りゅうこう), 順番(じゅんばん)입니다."
+    },
+    {
+      "sourceTag": "🔥 11/27 최신 오답 클리닉 5 (11/13 단어Q5 · Q10 오답) · 学び直す · 組み合わせる",
+      "question": "5. [11/13 단어 오답 복습] '다시 배우다(복습해 새로 익히다)'와 '조합하다'를 뜻하는 동사의 읽기가 바른 것은?",
+      "options": [
+        "まなびなおす(学び直す) ・ くみあわせる(組み合わせる)",
+        "ならいなおす(習い直す) ・ つみあわせる(積み合わせる)",
+        "まなびなおす(学び直す) ・ ならべかえる(並べ替える)",
+        "あそびなおす(遊び直す) ・ くみあわせる(組み合わせる)"
+      ],
+      "answerIndex": 0,
+      "explanation": "11/27 11/13 단어Q5·Q10 오답 포인트입니다! 学び直す(まなびなおす), 組み合わせる(くみあわせる)입니다."
+    },
+    {
+      "sourceTag": "🔥 11/27 연속 오답 클리닉 6 (11/26 복습Q2 · 11/17 단어Q4·Q10) · 主に · 予告 · 基本形",
+      "question": "6. [연속 오답 집중] 다음 한자 단어 3개의 히라가나 읽기가 모두 바른 것은?\n「主に ・ 予告 ・ 基本形」",
+      "options": [
+        "おもに ・ よこく ・ きほんけい",
+        "しゅに ・ よこく ・ きほんかた",
+        "おもに ・ ようこく ・ きほんけい",
+        "しゅに ・ よくこく ・ きほんけい"
+      ],
+      "answerIndex": 0,
+      "explanation": "11/21에 이어 11/27에도 틀린 연속 오답입니다! 主に(おもに: 주로), 予告(よこく: 예고), 基本形(きほんけい: 기본형) 꼭 암기해 주세요."
+    },
+    {
+      "sourceTag": "🔥 11/27 연속 오답 클리닉 7 (11/26 복습Q7 · 10/14 단어Q2) · 比べる",
+      "question": "7. [연속 오답 집중] '비교해서'를 뜻하는 일본어 표현 「比べて」의 올바른 읽기는?",
+      "options": [
+        "くらべて",
+        "しらべて",
+        "ならべて",
+        "こたえて"
+      ],
+      "answerIndex": 0,
+      "explanation": "11/21과 11/27 연속 오답입니다! '比べる(비교하다)'의 て형 '比べて'는 'くらべて'라고 읽습니다."
+    },
+    {
+      "sourceTag": "🔥 11/27 연속 오답 클리닉 8 (11/24·11/13 복습 연속 오답) · ～ながら & 조언",
+      "question": "8. [연속 오답 집중] '음악을 들으면서 공부해요 / 무리하지 않는 게 좋아요 / 빨리 자는 게 좋아요'가 모두 바른 것은?",
+      "options": [
+        "音楽を聞きながら勉強します。／ 無理しないほうがいいです。／ 早く寝たほうがいいです。",
+        "音楽を聞いてながら勉強します。／ 無理したないほうがいいです。／ 早く寝てほうがいいです。",
+        "音楽を聞きながら勉強します。／ 無理しないほうがいいです。／ 早く寝るほうがいいです。",
+        "音楽を聞くなから勉強します。／ 無理しなかったほうがいいです。／ 早く寝たほうがいいです。"
+      ],
+      "answerIndex": 0,
+      "explanation": "「～ながら」는 ます형 어간(聞きながら), 부정 조언은 「ない형+ほうがいい」(無理しないほうがいい), 긍정 조언은 「た형+ほうがいい」(寝たほうがいい)입니다."
+    },
+    {
+      "sourceTag": "🔥 11/27 오답 클리닉 9 (11/13 복습Q7 · 10/20 오답) · ～たことがあります & 2그룹 た形",
+      "question": "9. [11/13 복습 오답] '다이빙을 해 본 적이 있어요 / 오늘 아침 7시에 일어났어요'에 알맞은 형태는?\n「ダイビングを（ ㉠ ）。／ 今朝7時に（ ㉡ ）。」",
+      "options": [
+        "㉠ したことがあります / ㉡ 起きた",
+        "㉠ するこがあります / ㉡ 起いた",
+        "㉠ したことがあります / ㉡ 起った",
+        "㉠ してことがあります / ㉡ 起きた"
+      ],
+      "answerIndex": 0,
+      "explanation": "경험은 「た형 + ことがあります(したことがあります)」, 「起きる」는 2그룹 동사이므로 る를 떼고 た를 붙여 「起きた」가 됩니다."
+    },
+    {
+      "sourceTag": "🔥 12/6 JLPT N4 시험일 대비 10 · 날짜 특수 읽기 & N4 핵심",
+      "question": "10. [12/6 JLPT N4 최종 점검] '12월 6일에 JLPT N4 시험을 봅니다'에서 '6일'의 올바른 읽기와 조사가 바르게 짝지어진 것은?\n「12月6日（ ㉠ ）JLPT N4の試験を（ ㉡ ）。」",
+      "options": [
+        "むいか ・ ㉠ に / ㉡ 受けます",
+        "ろくにち ・ ㉠ で / ㉡ 合格します",
+        "むいか ・ ㉠ を / ㉡ 受けます",
+        "みっか ・ ㉠ に / ㉡ します"
+      ],
+      "answerIndex": 0,
+      "explanation": "6일은 특수 읽기 「むいか」, 날짜 뒤 조사 「に」, 시험을 치르다는 「試験を受けます」입니다! 12월 6일 합격 응원합니다!"
+    }
+  ]
+}
