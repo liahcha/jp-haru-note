@@ -1,0 +1,794 @@
+{
+  "id": "20261207",
+  "dateCompact": "20261207",
+  "dateTitle": "2026-12-07 (月)",
+  "yearMonth": "2026-12",
+  "yearMonthLabel": "2026년 12월",
+  "shortTopic": "JLPT 시험 후기 · い형용사 과거형(～かったです/よかった) · ～と思います · ～かもしれません(접속 주의) · 응원 메시지",
+  "tags": [
+    "#JLPT_N4_후기",
+    "#い형용사_과거형",
+    "#よかった",
+    "#～と思います",
+    "#～かもしれません",
+    "#試験の結果",
+    "#ほっとしました"
+  ],
+  "keyHighlights": [
+    {
+      "label": "핵심 회화 ① JLPT 시험 소감 & 안도 표현",
+      "html": "<span class='hl-key'>思ったより難しかったです</span> · <span class='hl-pill'>時間が足りませんでした</span> · <span class='hl-ok'>ほっとしました</span>(마음이 놓였어요)"
+    },
+    {
+      "label": "핵심 문법 ② 과거 · 생각 · 가능성 추측",
+      "html": "<span class='hl-key'>～かったです</span>(いい→よかった) · <span class='hl-key'>～と思います</span>(~라고 생각해요) · <span class='hl-key'>～かもしれません</span>(~일지도 몰라요)"
+    },
+    {
+      "label": "주의 포인트 ③ ～かもしれません 접속 규칙",
+      "html": "동사·い형용사 보통형 + かもしれません ／ <span class='hl-pill'>명사·な형용사</span> 현재 긍정형에는 <strong>「だ」 생략</strong> (<span class='jp'>休みかもしれません</span>)"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-20261207-1",
+      "category": "시험 후기 & 감정 회화",
+      "title": "JLPT 시험 소감 · 안도 · 결과 기다리기 표현",
+      "formula": "<span class='jp'><span class='mem-key'>思ったより</span> ～かったです</span> ／ <span class='jp'><span class='mem-key'>結果を楽しみに</span>待ちましょう</span>",
+      "coreMeaning": "생각보다 어려웠어요 / 긴장했어요 / 시간이 부족했어요 / 드디어 끝나서 마음이 놓였어요",
+      "patternSteps": [
+        {
+          "left": "① 시험 소감 묻고 답하기",
+          "right": "テストはどうでしたか？ → 難しかったです",
+          "note": "시험은 어땠어요? → 어려웠어요"
+        },
+        {
+          "left": "② 시험 중 느낌 표현",
+          "right": "思ったより難しかったです · 少し緊張しました · 時間が足りませんでした",
+          "note": "생각보다 어려움 / 조금 긴장함 / 시간이 부족함"
+        },
+        {
+          "left": "③ 시험 후 안도 & 결과 대기",
+          "right": "やっと試験が終わりました · ほっとしました · 結果はまだわかりません",
+          "note": "드디어 끝남 / 마음이 놓임 / 결과는 아직 모름"
+        }
+      ],
+      "memoryHook": "시험 볼 땐 [緊張しました + 時間が足りませんでした], 끝나면 [やっと終わりました + ほっとしました]!",
+      "description": "JLPT 시험을 치른 다음 날, 시험 소감과 감정을 자연스럽게 일본어로 나누며 익힌 핵심 회화 표현들입니다. 특히 '時間が足りませんでした(시간이 부족했어요)'와 'ほっとしました(마음이 놓였어요)'는 일상 회화에서도 매우 자주 쓰이므로 문장 통째로 익혀 두세요.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>일본어 표현</th><th>읽기</th><th>한국어 뜻</th></tr></thead><tbody><tr><td class=\"jp\"><ruby>思<rt>おも</rt></ruby>ったより<ruby>難<rt>むずか</rt></ruby>しかったです。</td><td>おもったよりむずかしかったです</td><td>생각보다 어려웠어요.</td></tr><tr><td class=\"jp\"><ruby>少<rt>すこ</rt></ruby>し<ruby>緊張<rt>きんちょう</rt></ruby>しました。</td><td>すこしきんちょうしました</td><td>조금 긴장했어요.</td></tr><tr><td class=\"jp\"><ruby>時間<rt>じかん</rt></ruby>が<ruby>足<rt>た</rt></ruby>りませんでした。</td><td>じかんがたりませんでした</td><td>시간이 부족했어요.</td></tr><tr><td class=\"jp\">やっと<ruby>試験<rt>しけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わりました。</td><td>やっとしけんがおわりました</td><td>드디어 시험이 끝났어요.</td></tr><tr><td class=\"jp\">ほっとしました。</td><td>ほっとしました</td><td>마음이 놓였어요.</td></tr><tr><td class=\"jp\"><ruby>結果<rt>けっか</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみに<ruby>待<rt>ま</rt></ruby>ちましょう。</td><td>けっかをたのしみにまちましょう</td><td>좋은 결과를 기대하며 기다려 봐요.</td></tr></tbody></table></div>",
+      "tip": "💬 <strong>회화 팁:</strong> 상대방이 수고했을 때는 <span class='jp'>「お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした」</span>로 인사하고, 결과는 <span class='jp'>「まだわかりません」</span>(아직 몰라요)라고 답합니다.",
+      "examples": [
+        {
+          "jp": "テストはどうでしたか？ — <span class='mem-key'><ruby>難<rt>むずか</rt></ruby>しかったです</span>。",
+          "ko": "시험은 어땠어요? — 어려웠어요."
+        },
+        {
+          "jp": "<span class='mem-key'><ruby>思<rt>おも</rt></ruby>ったより</span><ruby>難<rt>むずか</rt></ruby>しかったです。",
+          "ko": "생각보다 어려웠어요."
+        },
+        {
+          "jp": "<ruby>時間<rt>じかん</rt></ruby>が<span class='mem-key'><ruby>足<rt>た</rt></ruby>りませんでした</span>。",
+          "ko": "시간이 부족했어요."
+        },
+        {
+          "jp": "やっと<ruby>試験<rt>しけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わりました。<span class='mem-key'>ほっとしました</span>。",
+          "ko": "드디어 시험이 끝났어요. 마음이 놓였어요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261207-2",
+      "category": "형용사 활용 복습",
+      "title": "い형용사 과거형 (～かったです · 예외: いい → よかったです)",
+      "formula": "い형용사 어간(<span class='jp'>い</span> 탈락) + <span class='jp'><span class='mem-key'>かったです</span></span>",
+      "coreMeaning": "~했어요 / ~였어요 (「い」를 빼고 「かったです」를 붙임! 「でした」를 바로 붙이지 않음)",
+      "patternSteps": [
+        {
+          "left": "① 難しい (어렵다)",
+          "right": "難し + かったです = 難しかったです",
+          "note": "어려웠어요 (× 難しいでした / 難しいかった)"
+        },
+        {
+          "left": "② 楽しい · 忙しい",
+          "right": "楽しかったです · 忙しかったです",
+          "note": "즐거웠어요 · 바빴어요"
+        },
+        {
+          "left": "③ 불규칙 예외 (いい)",
+          "right": "いい → よかったです",
+          "note": "좋았어요 (× いかったです)"
+        }
+      ],
+      "memoryHook": "い 빼고 'かったです'! 단, 'いい'는 무조건 'よ'로 변신해서 'よかったです'!",
+      "description": "어제 치른 시험이나 지난 일의 감상을 말할 때 꼭 필요한 い형용사 과거형입니다. 한국어처럼 '명사 + でした'와 혼동해 '難しいでした'라고 실수하기 쉬우므로, 반드시 어미 'い'를 떼어내고 'かったです'를 붙이는 연습을 해야 합니다.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>기본형</th><th>과거 보통형</th><th>과거 정중형</th><th>뜻</th></tr></thead><tbody><tr><td class=\"jp\"><ruby>難<rt>むずか</rt></ruby>しい</td><td class=\"jp\"><ruby>難<rt>むずか</rt></ruby>しかった</td><td class=\"jp\"><strong><ruby>難<rt>むずか</rt></ruby>しかったです</strong></td><td>어려웠어요</td></tr><tr><td class=\"jp\"><ruby>楽<rt>たの</rt></ruby>しい</td><td class=\"jp\"><ruby>楽<rt>たの</rt></ruby>しかった</td><td class=\"jp\"><strong><ruby>楽<rt>たの</rt></ruby>しかったです</strong></td><td>즐거웠어요</td></tr><tr><td class=\"jp\"><ruby>忙<rt>いそが</rt></ruby>しい</td><td class=\"jp\"><ruby>忙<rt>いそが</rt></ruby>しかった</td><td class=\"jp\"><strong><ruby>忙<rt>いそが</rt></ruby>しかったです</strong></td><td>바빴어요</td></tr><tr><td class=\"jp\"><strong>いい</strong> (예외)</td><td class=\"jp\">よかった</td><td class=\"jp\"><strong>よかったです</strong></td><td>좋았어요</td></tr></tbody></table></div>",
+      "tip": "✏️ <strong>복습 챌린지 ①:</strong> <span class='jp'><ruby>昨日<rt>きのう</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>は（<span class='mem-key'><ruby>難<rt>むずか</rt></ruby>しかった</span>）です。</span>",
+      "examples": [
+        {
+          "jp": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>は<span class='mem-key'><ruby>難<rt>むずか</rt></ruby>しかったです</span>。",
+          "ko": "어제 시험은 어려웠어요."
+        },
+        {
+          "jp": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>レッスン<rt>れっすん</rt></ruby>は<span class='mem-key'><ruby>楽<rt>たの</rt></ruby>しかったです</span>。",
+          "ko": "일본어 레슨은 즐거웠어요."
+        },
+        {
+          "jp": "<ruby>先週<rt>せんしゅう</rt></ruby>はとても<span class='mem-key'><ruby>忙<rt>いそが</rt></ruby>しかったです</span>。",
+          "ko": "지난주는 매우 바빴어요."
+        },
+        {
+          "jp": "<ruby>体調<rt>たいちょう</rt></ruby>が<span class='mem-key'>よかったです</span>。",
+          "ko": "컨디션이 좋았어요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261207-3",
+      "category": "의견 · 추측 표현 ①",
+      "title": "～と思います (~라고 생각해요 / ~할 것 같아요)",
+      "formula": "보통형(동사·형용사·명사だ) + <span class='jp'><span class='mem-key'>と思います</span></span>",
+      "coreMeaning": "~라고 생각해요 / ~할 것 같아요 (자신의 생각이나 판단을 나타내는 표현)",
+      "patternSteps": [
+        {
+          "left": "① 가능형 + と思います",
+          "right": "合格できる + と思います",
+          "note": "합격할 수 있을 것 같아요"
+        },
+        {
+          "left": "② ～かもしれません과 비교",
+          "right": "と思います (내 생각/확신 쪽) vs かもしれません (반신반의 가능성)",
+          "note": "확신 정도에 따라 두 표현 구분 사용"
+        }
+      ],
+      "memoryHook": "내 의견·판단은 '보통형 + と思います'! 가능형(合格できる)과도 찰떡궁합!",
+      "description": "자신의 생각이나 판단을 말할 때 사용하는 핵심 문형입니다. '合格する(합격하다)'의 가능형 '合格できる(합격할 수 있다)' 뒤에 'と思います'를 붙이면 '합격할 수 있을 것 같아요'라는 긍정적인 기대와 판단을 표현할 수 있습니다.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>표현</th><th>확신 정도</th><th>예문</th><th>한국어 뜻</th></tr></thead><tbody><tr><td class=\"jp\"><strong>～と思います</strong></td><td>자신의 생각·판단</td><td class=\"jp\"><ruby>合格<rt>ごうかく</rt></ruby>できる<strong>と思います</strong>。</td><td>합격할 수 있을 것 같아요.</td></tr><tr><td class=\"jp\"><strong>～かもしれません</strong></td><td>확신 없는 가능성</td><td class=\"jp\"><ruby>合格<rt>ごうかく</rt></ruby>する<strong>かもしれません</strong>。</td><td>합격할지도 몰라요.</td></tr></tbody></table></div>",
+      "tip": "💡 <strong>구분 포인트:</strong> 두 표현 모두 앞에는 보통형이 오지만, <strong>명사·な형용사</strong> 현재 긍정형에서 「～だと思います」는 <strong>だ</strong>가 붙고, 「～かもしれません」은 <strong>だ</strong>를 붙이지 않는 큰 차이가 있습니다!",
+      "examples": [
+        {
+          "jp": "<ruby>合格<rt>ごうかく</rt></ruby>できる<span class='mem-key'>と思います</span>。",
+          "ko": "합격할 수 있을 것 같아요."
+        },
+        {
+          "jp": "<ruby>良<rt>よ</rt></ruby>い<ruby>結果<rt>けっか</rt></ruby>になる<span class='mem-key'>と思います</span>。",
+          "ko": "좋은 결과가 나올 거라고 생각해요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261207-4",
+      "category": "의견 · 추측 표현 ② (오늘의 핵심)",
+      "title": "～かもしれません (~일지도 몰라요 / ~할 수도 있어요)",
+      "formula": "동사·い형용사 보통형 + <span class='jp'><span class='mem-key'>かもしれません</span></span> ／ 명사·な형용사(<strong>だ 탈락</strong>) + <span class='jp'><span class='mem-key'>かもしれません</span></span>",
+      "coreMeaning": "~일지도 몰라요 / ~할 수도 있어요 (확신은 없지만 가능성이 있을 때 사용)",
+      "patternSteps": [
+        {
+          "left": "① 동사 · い형용사 접속",
+          "right": "行くかもしれません · 難しいかもしれません",
+          "note": "동사 사전형/보통형, い형용사 그대로 연결"
+        },
+        {
+          "left": "② な형용사 접속 (⚠️ だ 탈락!)",
+          "right": "静かだ (X) → 静かかもしれません (O)",
+          "note": "な형용사 어간만! 'だ'나 'な' 붙이지 않음"
+        },
+        {
+          "left": "③ 명사 접속 (⚠️ だ 탈락!)",
+          "right": "休みだ (X) → 休みかもしれません (O)",
+          "note": "명사 그대로! 'だ'나 'です' 붙이지 않음"
+        }
+      ],
+      "memoryHook": "'명사·な형용사 + かもしれません'에는 절대 'だ'를 쓰지 않는다! (休みかもしれません!)",
+      "description": "확신은 없지만 어떤 가능성이 열려 있을 때 쓰는 매우 중요한 N4 문법입니다. 시험에서 가장 많이 나오는 함정은 명사와 な형용사의 현재 긍정형 접속입니다. '休みだかもしれません(X)', '休みですかもしれません(X)'가 아니라 반드시 '休みかもしれません(O)'처럼 'だ'를 빼고 바로 연결해야 합니다.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>품사</th><th>접속 규칙 (현재 긍정)</th><th>올바른 예</th><th>주의 (틀린 예)</th></tr></thead><tbody><tr><td><strong>동사</strong></td><td>사전형 / 보통형 + かもしれません</td><td class=\"jp\"><ruby>行<rt>い</rt></ruby>くかもしれません / <ruby>降<rt>ふ</rt></ruby>るかもしれません</td><td>× 行きますかもしれません</td></tr><tr><td><strong>い형용사</strong></td><td>～い + かもしれません</td><td class=\"jp\"><ruby>難<rt>むずか</rt></ruby>しいかもしれません</td><td>× 難しかかもしれません</td></tr><tr><td><strong>な형용사</strong></td><td>어간 (<strong>だ 탈락</strong>) + かもしれません</td><td class=\"jp\"><strong><ruby>静<rt>しず</rt></ruby>か</strong>かもしれません</td><td>× 静かだかもしれません / 静かな〜</td></tr><tr><td><strong>명사</strong></td><td>명사 (<strong>だ 탈락</strong>) + かもしれません</td><td class=\"jp\"><strong><ruby>休<rt>やす</rt></ruby>み</strong>かもしれません</td><td>× 休みだかもしれません / 休みです〜</td></tr></tbody></table></div>",
+      "tip": "✏️ <strong>복습 챌린지 ②③:</strong> <span class='jp'><ruby>明日<rt>あした</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が（<span class='mem-key'><ruby>降<rt>ふ</rt></ruby>る</span>）かもしれません。／ <ruby>明日<rt>あした</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>が（<span class='mem-key'><ruby>休<rt>やす</rt></ruby>み</span>）かもしれません。</span>",
+      "examples": [
+        {
+          "jp": "<ruby>合格<rt>ごうかく</rt></ruby>する<span class='mem-key'>かもしれません</span>。",
+          "ko": "합격할지도 몰라요."
+        },
+        {
+          "jp": "<ruby>明日<rt>あした</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<span class='mem-key'>かもしれません</span>。",
+          "ko": "내일은 비가 올지도 몰라요."
+        },
+        {
+          "jp": "<ruby>明日<rt>あした</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>が<span class='mem-key'><ruby>休<rt>やす</rt></ruby>みかもしれません</span>。",
+          "ko": "내일은 회사가 쉴지도 몰라요."
+        },
+        {
+          "jp": "ここは<span class='mem-key'><ruby>静<rt>しず</rt></ruby>かかもしれません</span>。",
+          "ko": "여기는 조용할지도 몰라요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261207-5",
+      "category": "실전 연습 & 말하기",
+      "title": "✏️ 복습 챌린지 ①~⑤ & 🗣️ 스피킹 연습 ⑥~⑧",
+      "formula": "과거형 · <span class='jp'>～かもしれません</span> · <span class='jp'>～たあとで</span> · <span class='jp'>～辞書形前に</span> 총정리",
+      "coreMeaning": "어제 시험을 주제로 핵심 문법 5문항을 점검하고 내 기분을 일본어로 말해 보기",
+      "patternSteps": [
+        {
+          "left": "①~③ 오늘의 문법 정답",
+          "right": "難しかった(です) / 降る(かもしれません) / 休み(かもしれません)",
+          "note": "い형용사 과거형 & 동사/명사 かもしれません 접속"
+        },
+        {
+          "left": "④~⑤ 지난 복습 정답",
+          "right": "終わったあとで / 寝る前に",
+          "note": "あとで 앞은 た形! 前に 앞은 사전형!"
+        },
+        {
+          "left": "⑥~⑧ 스피킹 연습",
+          "right": "試験はどうでしたか？ / 終わってから何をしましたか？ / これから何を勉強したいですか？",
+          "note": "과거형·～てから·～たい입니다로 대답해 보기"
+        }
+      ],
+      "memoryHook": "오늘의 챌린지 5관왕: [難しかった] · [降る] · [休み] · [終わったあとで] · [寝る前に]!",
+      "description": "HARU 선생님이 준비해 주신 5가지 빈칸 챌린지와 3가지 스피킹 질문입니다. 지난주에 배운 'た形＋あとで'와 '辞書形＋前に'도 함께 복습하며, 어제 시험이 끝난 뒤 무엇을 했는지, 앞으로 어떤 일본어를 공부하고 싶은지 직접 소리 내어 말해 보세요.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>스피킹 질문</th><th>모범 답변 예시</th><th>해석</th></tr></thead><tbody><tr><td class=\"jp\">⑥ <ruby>昨日<rt>きのう</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>はどうでしたか？</td><td class=\"jp\"><ruby>思<rt>おも</rt></ruby>ったより<ruby>難<rt>むずか</rt></ruby>しかったですが、ほっとしました。</td><td>생각보다 어려웠지만 마음이 놓였어요.</td></tr><tr><td class=\"jp\">⑦ <ruby>試験<rt>しけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってから、<ruby>何<rt>なに</rt></ruby>をしましたか？</td><td class=\"jp\"><ruby>試験<rt>しけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってから、ゆっくり<ruby>休<rt>やす</rt></ruby>みました。</td><td>시험이 끝나고 나서 푹 쉬었어요.</td></tr><tr><td class=\"jp\">⑧ これからどんな<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>したいですか？</td><td class=\"jp\">もっと<ruby>会話<rt>かいわ</rt></ruby>の<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>したいです！</td><td>회화 일본어를 더 공부하고 싶어요!</td></tr></tbody></table></div>",
+      "tip": "🎯 <strong>오늘의 포인트:</strong> ④번 <span class='jp'><ruby>試験<rt>しけん</rt></ruby>が（<ruby>終<rt>お</rt></ruby>わった）あとで</span>와 ⑤번 <span class='jp'>よく（<ruby>寝<rt>ね</rt></ruby>る）<ruby>前<rt>まえ</rt></ruby>に</span>처럼 'あとで=과거형', '前に=사전형' 공식을 절대 잊지 마세요!",
+      "examples": [
+        {
+          "jp": "<ruby>試験<rt>しけん</rt></ruby>が<span class='mem-key'><ruby>終<rt>お</rt></ruby>わったあとで</span>、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いました。",
+          "ko": "시험이 끝난 후에 친구를 만났어요."
+        },
+        {
+          "jp": "<ruby>昨日<rt>きのう</rt></ruby>はよく<span class='mem-key'><ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に</span>、<ruby>歯<rt>は</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>きました。",
+          "ko": "어제는 푹 자기 전에 이를 닦았어요."
+        }
+      ]
+    },
+    {
+      "id": "g-20261207-6",
+      "category": "선생님 응원 메시지 & 핵심 표현",
+      "title": "💌 HARU 선생님의 격려 메시지 (결과보다 소중한 노력)",
+      "formula": "<span class='jp'>～<span class='mem-key'>にかかわらず</span></span> ／ <span class='jp'><span class='mem-key'>決<rt>けっ</rt>して無駄にはなりません</span></span>",
+      "coreMeaning": "시험 결과와 상관없이, 그동안 열심히 노력해 온 시간은 결코 헛되지 않을 거예요!",
+      "patternSteps": [
+        {
+          "left": "① 걱정 내려놓기",
+          "right": "結果はまだわかりませんから、あまり心配しないでくださいね",
+          "note": "결과는 아직 모르니 너무 걱정하지 마세요"
+        },
+        {
+          "left": "② 노력의 가치 (명언 표현)",
+          "right": "試験の結果にかかわらず、頑張ってきたことは決して無駄にはなりません",
+          "note": "결과와 상관없이 노력해 온 것은 결코 헛되지 않아요"
+        },
+        {
+          "left": "③ 앞으로의 다짐",
+          "right": "これからも少しずつ、楽しく日本語を勉強していきましょう",
+          "note": "앞으로도 조금씩 즐겁게 공부해 나가요"
+        }
+      ],
+      "memoryHook": "結果にかかわらず(결과와 상관없이), 決して無駄にはなりません(결코 헛되지 않는다)!",
+      "description": "시험 직후 지치고 긴장됐을 리아 씨를 위해 HARU 선생님이 보내주신 따뜻한 격려 메시지입니다. '～にかかわらず(~와 상관없이)', '決して～ない(결코 ~하지 않다)', '無駄(むだ: 헛됨, 낭비)', '期待する(기대하다)', '学習(학습)' 등 N3 수준의 멋진 어휘들도 함께 익혀 두세요.",
+      "extraHtml": "<div class=\"memo-table-wrap\"><table class=\"memo-table\"><thead><tr><th>표현</th><th>읽기</th><th>한국어 뜻</th></tr></thead><tbody><tr><td class=\"jp\"><ruby>結果<rt>けっか</rt></ruby>にかかわらず</td><td>けっかにかかわらず</td><td>결과와 상관없이</td></tr><tr><td class=\"jp\"><ruby>決<rt>けっ</rt></ruby>して<ruby>無駄<rt>むだ</rt></ruby>にはなりません</td><td>けっしてむだにはなりません</td><td>결코 헛되지 않을 거예요</td></tr><tr><td class=\"jp\"><ruby>良<rt>よ</rt></ruby>い<ruby>結果<rt>けっか</rt></ruby>を<ruby>期待<rt>きたい</rt></ruby>して</td><td>よいけっかをきたいして</td><td>좋은 결과를 기대하며</td></tr><tr><td class=\"jp\"><ruby>日本語学習<rt>にほんごがくしゅう</rt></ruby></td><td>にほんごがくしゅう</td><td>일본어 학습</td></tr></tbody></table></div>",
+      "tip": "🌷 <strong>HARU 선생님의 한마디:</strong> 「<ruby>今日<rt>きょう</rt></ruby>もありがとうございました。ゆっくり<ruby>休<rt>やす</rt></ruby>んでくださいね。」 — 정말 고생 많으셨어요! 😊",
+      "examples": [
+        {
+          "jp": "<ruby>良<rt>よ</rt></ruby>い<ruby>結果<rt>けっか</rt></ruby>を<span class='mem-key'><ruby>期待<rt>きたい</rt></ruby>して</span>、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>待<rt>ま</rt></ruby>ちましょう！",
+          "ko": "좋은 결과를 기대하면서 함께 기다려 봐요!"
+        },
+        {
+          "jp": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>にかかわらず、<ruby>頑張<rt>がんば</rt></ruby>ってきたことは<span class='mem-key'><ruby>決<rt>けっ</rt></ruby>して<ruby>無駄<rt>むだ</rt></ruby>にはなりません</span>。",
+          "ko": "시험 결과와 상관없이 그동안 열심히 노력해 온 것은 결코 헛되지 않을 거예요."
+        },
+        {
+          "jp": "これからもLiahさんの<ruby>日本語学習<rt>にほんごがくしゅう</rt></ruby>を<ruby>心<rt>こころ</rt></ruby>から<span class='mem-key'><ruby>応援<rt>おうえん</rt></ruby>しています</span>！",
+          "ko": "앞으로도 리아 씨의 일본어 공부를 진심으로 응원할게요!"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "テスト",
+      "reading": "てすと",
+      "row": "た",
+      "category": "학습·시험",
+      "meaning": "테스트, 시험",
+      "exampleJp": "テストはどうでしたか？",
+      "exampleKo": "시험은 어땠어요?"
+    },
+    {
+      "word": "難しい",
+      "reading": "むずかしい",
+      "row": "ま",
+      "category": "い형용사",
+      "meaning": "어렵다",
+      "exampleJp": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しかったです。",
+      "exampleKo": "어제 시험은 어려웠어요."
+    },
+    {
+      "word": "お疲れ様でした",
+      "reading": "おつかれさまでした",
+      "row": "あ",
+      "category": "인사·회화",
+      "meaning": "수고하셨습니다",
+      "exampleJp": "JLPTの<ruby>試験<rt>しけん</rt></ruby>、お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした！",
+      "exampleKo": "JLPT 시험 보느라 수고하셨습니다!"
+    },
+    {
+      "word": "結果",
+      "reading": "けっか",
+      "row": "か",
+      "category": "학습·시험",
+      "meaning": "결과",
+      "exampleJp": "<ruby>結果<rt>けっか</rt></ruby>はまだわかりません。",
+      "exampleKo": "결과는 아직 몰라요."
+    },
+    {
+      "word": "楽しみ",
+      "reading": "たのしみ",
+      "row": "た",
+      "category": "감정·명사",
+      "meaning": "기대, 즐거움",
+      "exampleJp": "<ruby>結果<rt>けっか</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみに<ruby>待<rt>ま</rt></ruby>ちましょう。",
+      "exampleKo": "좋은 결과를 기대하며 기다려 봐요."
+    },
+    {
+      "word": "思ったより",
+      "reading": "おもったより",
+      "row": "あ",
+      "category": "비교·부사적 표현",
+      "meaning": "생각보다",
+      "exampleJp": "<ruby>思<rt>おも</rt></ruby>ったより<ruby>難<rt>むずか</rt></ruby>しかったです。",
+      "exampleKo": "생각보다 어려웠어요."
+    },
+    {
+      "word": "緊張する",
+      "reading": "きんちょうする",
+      "row": "か",
+      "category": "감정·동사",
+      "meaning": "긴장하다",
+      "exampleJp": "<ruby>少<rt>すこ</rt></ruby>し<ruby>緊張<rt>きんちょう</rt></ruby>しました。",
+      "exampleKo": "조금 긴장했어요."
+    },
+    {
+      "word": "足りる",
+      "reading": "たりる",
+      "row": "た",
+      "category": "동사 (2그룹)",
+      "meaning": "충분하다, 모자라지 않다 (足りない: 부족하다)",
+      "exampleJp": "<ruby>時間<rt>じかん</rt></ruby>が<ruby>足<rt>た</rt></ruby>りませんでした。",
+      "exampleKo": "시간이 부족했어요."
+    },
+    {
+      "word": "やっと",
+      "reading": "やっと",
+      "row": "や",
+      "category": "부사",
+      "meaning": "드디어, 겨우",
+      "exampleJp": "やっと<ruby>試験<rt>しけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わりました。",
+      "exampleKo": "드디어 시험이 끝났어요."
+    },
+    {
+      "word": "ほっとする",
+      "reading": "ほっとする",
+      "row": "は",
+      "category": "감정·동사",
+      "meaning": "안도하다, 마음이 놓이다",
+      "exampleJp": "<ruby>試験<rt>しけん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わって、ほっとしました。",
+      "exampleKo": "시험이 끝나서 마음이 놓였어요."
+    },
+    {
+      "word": "合格する",
+      "reading": "ごうかくする",
+      "row": "か",
+      "category": "학습·시험",
+      "meaning": "합격하다",
+      "exampleJp": "<ruby>合格<rt>ごうかく</rt></ruby>できると<ruby>思<rt>おも</rt></ruby>います。",
+      "exampleKo": "합격할 수 있을 것 같아요."
+    },
+    {
+      "word": "雨が降る",
+      "reading": "あめがふる",
+      "row": "あ",
+      "category": "날씨·동사",
+      "meaning": "비가 내리다, 비가 오다",
+      "exampleJp": "<ruby>明日<rt>あした</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るかもしれません。",
+      "exampleKo": "내일은 비가 올지도 몰라요."
+    },
+    {
+      "word": "接続",
+      "reading": "せつぞく",
+      "row": "さ",
+      "category": "문법·학습",
+      "meaning": "접속, 연결",
+      "exampleJp": "<ruby>接続<rt>せつぞく</rt></ruby>のポイントを<ruby>確認<rt>かくにん</rt></ruby>しましょう。",
+      "exampleKo": "접속 포인트를 확인해 봅시다."
+    },
+    {
+      "word": "休み",
+      "reading": "やすみ",
+      "row": "や",
+      "category": "일상·명사",
+      "meaning": "휴일, 쉼, 휴무",
+      "exampleJp": "<ruby>明日<rt>あした</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>休<rt>やす</rt></ruby>みかもしれません。",
+      "exampleKo": "내일은 회사가 쉴지도 몰라요."
+    },
+    {
+      "word": "期待する",
+      "reading": "きたいする",
+      "row": "か",
+      "category": "감정·동사",
+      "meaning": "기대하다",
+      "exampleJp": "<ruby>良<rt>よ</rt></ruby>い<ruby>結果<rt>けっか</rt></ruby>を<ruby>期待<rt>きたい</rt></ruby>して<ruby>待<rt>ま</rt></ruby>ちましょう。",
+      "exampleKo": "좋은 결과를 기대하며 기다려 봐요."
+    },
+    {
+      "word": "決して",
+      "reading": "けっして",
+      "row": "か",
+      "category": "부사 (부정 호응)",
+      "meaning": "결코 (~않다)",
+      "exampleJp": "<ruby>頑張<rt>がんば</rt></ruby>ったことは<ruby>決<rt>けっ</rt></ruby>して<ruby>無駄<rt>むだ</rt></ruby>にはなりません。",
+      "exampleKo": "노력한 것은 결코 헛되지 않을 거예요."
+    },
+    {
+      "word": "無駄",
+      "reading": "むだ",
+      "row": "ま",
+      "category": "な형용사·명사",
+      "meaning": "헛됨, 소용없음, 낭비",
+      "exampleJp": "<ruby>決<rt>けっ</rt></ruby>して<ruby>無駄<rt>むだ</rt></ruby>にはなりません。",
+      "exampleKo": "결코 헛되지 않을 거예요."
+    },
+    {
+      "word": "学習",
+      "reading": "がくしゅう",
+      "row": "か",
+      "category": "학습",
+      "meaning": "학습, 공부",
+      "exampleJp": "<ruby>日本語学習<rt>にほんごがくしゅう</rt></ruby>を<ruby>応援<rt>おうえん</rt></ruby>しています！",
+      "exampleKo": "일본어 학습을 응원하고 있어요!"
+    }
+  ],
+  "grammarQuiz": [
+    {
+      "question": "1. [HARU샘 복습 챌린지 ① · い형용사 과거형] 괄호 안에 들어갈 올바른 답을 고르세요.\n「昨日の試験は（　）です。」",
+      "options": [
+        "難しいかった",
+        "難しかった",
+        "難しくかった",
+        "難しいでした"
+      ],
+      "answerIndex": 1,
+      "explanation": "い형용사의 과거형은 어미 「い」를 떼고 「かったです」를 붙여 「難しかったです」라고 합니다."
+    },
+    {
+      "question": "2. [HARU샘 복습 챌린지 ② · ～かもしれません(동사)] 괄호 안에 들어갈 올바른 답을 고르세요.\n「明日は雨が（　）かもしれません。」",
+      "options": [
+        "降ります",
+        "降る",
+        "降って",
+        "降り"
+      ],
+      "answerIndex": 1,
+      "explanation": "「～かもしれません」 앞에는 동사의 보통형(사전형 「降る」)이 옵니다."
+    },
+    {
+      "question": "3. [HARU샘 복습 챌린지 ③ · ～かもしれません(명사)] 괄호 안에 들어갈 올바른 답을 고르세요.\n「明日は会社が（　）かもしれません。」",
+      "options": [
+        "休みだ",
+        "休みです",
+        "休み",
+        "休みな"
+      ],
+      "answerIndex": 2,
+      "explanation": "명사와 な형용사의 현재 긍정형 뒤에 「かもしれません」이 올 때는 「だ」를 붙이지 않고 명사 그대로 「休みかもしれません」이라고 합니다."
+    },
+    {
+      "question": "4. [HARU샘 복습 챌린지 ④ · ～たあとで] 괄호 안에 들어갈 올바른 답을 고르세요.\n「試験が（　）あとで、友達に会いました。」",
+      "options": [
+        "終わる",
+        "終わって",
+        "終わります",
+        "終わった"
+      ],
+      "answerIndex": 3,
+      "explanation": "'~한 후에'를 뜻하는 「あとで」 앞에는 동사의 た형인 「終わった」가 옵니다."
+    },
+    {
+      "question": "5. [HARU샘 복습 챌린지 ⑤ · ～前に] 괄호 안에 들어갈 올바른 답을 고르세요.\n「昨日はよく（　）前に、歯を磨きました。」",
+      "options": [
+        "寝た",
+        "寝て",
+        "寝る",
+        "寝ます"
+      ],
+      "answerIndex": 2,
+      "explanation": "뒷절이 과거형(磨きました)이어도 「前に」 앞에는 항상 동사 사전형(원형) 「寝る」가 옵니다."
+    },
+    {
+      "question": "6. [い형용사 예외 · いい] '어제는 컨디션이 좋았어요 / 오늘은 즐거웠어요'의 과거형 표현이 모두 바른 것은?",
+      "options": [
+        "昨日は体調がよかったです。／ 今日は楽しかったです。",
+        "昨日は体調がいいかったです。／ 今日は楽しいでした。",
+        "昨日は体調がよかったです。／ 今日は楽しいかったです。",
+        "昨日は体調がいいでした。／ 今日は楽しかったです。"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いい(좋다)」의 과거형은 불규칙 예외로 「よかったです」가 되며, 「楽しい」는 「楽しかったです」입니다."
+    },
+    {
+      "question": "7. [～かもしれません · な형용사 접속] '여기는 조용할지도 몰라요'를 바르게 표현한 문장은?",
+      "options": [
+        "ここは静かかもしれません。",
+        "ここは静かだかもしれません。",
+        "ここは静かなかもしれません。",
+        "ここは静かですかもしれません。"
+      ],
+      "answerIndex": 0,
+      "explanation": "な형용사 「静かだ」가 「かもしれません」 앞에 올 때는 「だ」를 빼고 「静かかもしれません」이라고 합니다."
+    },
+    {
+      "question": "8. [～と思います vs ～かもしれません] '합격할 수 있을 것 같아요'와 '합격할지도 몰라요'가 바르게 짝지어진 것은?",
+      "options": [
+        "合格できると思います。／ 合格するかもしれません。",
+        "合格できるかもしれません。／ 合格すると思います。",
+        "合格できと思います。／ 合格しますかもしれません。",
+        "合格できるだと思います。／ 合格するだかもしれません。"
+      ],
+      "answerIndex": 0,
+      "explanation": "자신의 판단·생각은 「合格できると思います」, 가능성이 있을 때는 「合格するかもしれません」입니다."
+    },
+    {
+      "question": "9. [시험 후기 회화] '생각보다 어려웠어요 / 시간이 부족했어요'를 바르게 표현한 것은?",
+      "options": [
+        "思ったより難しかったです。／ 時間が足りませんでした。",
+        "思うより難しいでした。／ 時間が足りなかったです。",
+        "思ったより難しかったです。／ 時間が足りません。",
+        "思ったから難しかったです。／ 時間が足りないでした。"
+      ],
+      "answerIndex": 0,
+      "explanation": "'생각보다'는 「思ったより」, '시간이 부족했어요'는 과거 부정 「時間が足りませんでした」입니다."
+    },
+    {
+      "question": "10. [선생님 메시지 문법] '결과와 상관없이, 열심히 노력한 것은 결코 헛되지 않아요'의 빈칸에 알맞은 것은?\n「結果（ ㉠ ）、頑張ってきたことは（ ㉡ ）無駄にはなりません。」",
+      "options": [
+        "㉠ にかかわらず / ㉡ 決して",
+        "㉠ について / ㉡ きっと",
+        "㉠ にかかわらず / ㉡ ずっと",
+        "㉠ のあとで / ㉡ 決して"
+      ],
+      "answerIndex": 0,
+      "explanation": "'~와 상관없이'는 「～にかかわらず」, 부정과 호응해 '결코 ~않다'를 뜻하는 부사는 「決して(けっして)」입니다."
+    }
+  ],
+  "vocabQuiz": [
+    {
+      "question": "1. '어렵다'를 뜻하는 형용사 「難しい」의 올바른 히라가나 읽기는?",
+      "options": [
+        "むずかしい",
+        "たのしい",
+        "いそがしい",
+        "あたたかい"
+      ],
+      "answerIndex": 0,
+      "explanation": "'難しい'는 'むずかしい(어렵다)'라고 읽습니다."
+    },
+    {
+      "question": "2. '결과'를 뜻하는 한자 「結果」의 올바른 히라가나 읽기는?",
+      "options": [
+        "けっか",
+        "けっして",
+        "しけん",
+        "がくしゅう"
+      ],
+      "answerIndex": 0,
+      "explanation": "'結果'는 'けっか(결과)'라고 읽습니다."
+    },
+    {
+      "question": "3. '조금 긴장했어요'에서 「緊張」의 올바른 히라가나 읽기는?",
+      "options": [
+        "きんちょう",
+        "あんしん",
+        "じしん",
+        "きたい"
+      ],
+      "answerIndex": 0,
+      "explanation": "'緊張'은 'きんちょう(긴장)'이라고 읽습니다."
+    },
+    {
+      "question": "4. '시간이 부족했어요'의 「足りる(충분하다/모자라지 않다)」의 올바른 읽기는?",
+      "options": [
+        "たりる",
+        "おわる",
+        "まもる",
+        "ふる"
+      ],
+      "answerIndex": 0,
+      "explanation": "'足りる'는 'たりる'라고 읽으며, '時間が足りませんでした'는 '시간이 부족했어요'라는 뜻입니다."
+    },
+    {
+      "question": "5. '드디어'를 뜻하는 「やっと」와 '안도하다, 마음이 놓이다'를 뜻하는 표현이 바르게 짝지어진 것은?",
+      "options": [
+        "やっと ・ ほっとする",
+        "もっと ・ びっくりする",
+        "ずっと ・ ゆっくりする",
+        "やっと ・ きっとする"
+      ],
+      "answerIndex": 0,
+      "explanation": "'やっと試験が終わりました(드디어 시험이 끝났어요)', 'ほっとしました(마음이 놓였어요)'입니다."
+    },
+    {
+      "question": "6. '합격하다'를 뜻하는 한자 「合格する」의 올바른 읽기는?",
+      "options": [
+        "ごうかくする",
+        "こうかくする",
+        "ごうかする",
+        "がくしゅうする"
+      ],
+      "answerIndex": 0,
+      "explanation": "'合格する'는 'ごうかくする(합격하다)'라고 읽습니다."
+    },
+    {
+      "question": "7. '내일은 비가 올지도 몰라요'에서 「雨が降る」의 올바른 읽기는?",
+      "options": [
+        "あめがふる",
+        "あめがなる",
+        "あめがでる",
+        "あめがとる"
+      ],
+      "answerIndex": 0,
+      "explanation": "'雨(あめ: 비)'가 '降る(ふる: 내리다)' → 'あめがふる'입니다."
+    },
+    {
+      "question": "8. '기대하다'를 뜻하는 한자 「期待する」의 올바른 읽기는?",
+      "options": [
+        "きたいする",
+        "たいちょうする",
+        "あんしんする",
+        "せつぞくする"
+      ],
+      "answerIndex": 0,
+      "explanation": "'期待する'는 'きたいする(기대하다)'라고 읽습니다."
+    },
+    {
+      "question": "9. '헛됨, 소용없음'을 뜻하는 한자 「無駄」의 올바른 읽기는?",
+      "options": [
+        "むだ",
+        "むり",
+        "まし",
+        "やすみ"
+      ],
+      "answerIndex": 0,
+      "explanation": "'無駄'는 'むだ(헛됨, 낭비)'라고 읽으며, '無駄にはなりません(헛되지 않아요)'처럼 씁니다."
+    },
+    {
+      "question": "10. '접속(연결)'과 '학습'을 뜻하는 한자의 읽기가 바르게 짝지어진 것은?",
+      "options": [
+        "接続(せつぞく) ・ 学習(がくしゅう)",
+        "接続(せつそく) ・ 学習(がくしゅ)",
+        "期待(きたい) ・ 緊張(きんちょう)",
+        "結果(けっか) ・ 試験(しけん)"
+      ],
+      "answerIndex": 0,
+      "explanation": "接続(せつぞく: 접속), 学習(がくしゅう: 학습)입니다."
+    }
+  ],
+  "reviewQuiz": [
+    {
+      "sourceTag": "🔥 12/07 최신 오답 클리닉 1 (11/30 단어Q2 오답) · まし",
+      "question": "1. [11/30 단어 오답 복습] '완전히 좋은 것은 아니지만 지난주보다 이번 주가 그나마 조금 낫다'를 뜻하는 표현은?",
+      "options": [
+        "まし",
+        "もっと",
+        "むだ",
+        "ずっと"
+      ],
+      "answerIndex": 0,
+      "explanation": "12/06·12/07 풀이에서 틀리셨던 11/30 단어Q2 포인트입니다! '先週より今週のほうが少しましです(그나마 좀 낫다)'의 'まし'를 꼭 기억해 주세요."
+    },
+    {
+      "sourceTag": "🔥 12/07 최신 오답 클리닉 2 (11/30 단어Q3 오답) · 発音",
+      "question": "2. [11/30 단어 오답 복습] '완벽한 발음'에서 '발음'을 뜻하는 한자 「発音」의 올바른 히라가나 읽기는?",
+      "options": [
+        "はつおん",
+        "はつこえ",
+        "はっおん",
+        "ほつおん"
+      ],
+      "answerIndex": 0,
+      "explanation": "12/06·12/07 풀이 오답 포인트입니다! '発音'은 'はつこえ'가 아니라 'はつおん'이라고 읽습니다."
+    },
+    {
+      "sourceTag": "🔥 12/07 연속 오답 클리닉 3 (11/30 복습Q4 · 11/24 단어Q2·Q6) · 流行 · 順番",
+      "question": "3. [연속 오답 집중] '유행'을 뜻하는 「流行」과 '순서'를 뜻하는 「順番」의 히라가나 읽기가 모두 바른 것은?",
+      "options": [
+        "りゅうこう ・ じゅんばん",
+        "りゅうぎょう ・ じゅんぱん",
+        "ゆうこう ・ しゅんばん",
+        "りゅうこう ・ しゅんばん"
+      ],
+      "answerIndex": 0,
+      "explanation": "11/27과 12/07 연속 오답입니다! 流行(りゅうこう), 順番(じゅんばん) 확실히 각인시켜 두세요."
+    },
+    {
+      "sourceTag": "🔥 12/07 연속 오답 클리닉 4 (11/30 복습Q7 · 11/26 복습Q7 · 10/14 단어Q2) · 比べる",
+      "question": "4. [3회 연속 오답 격파!] '비교해서'를 뜻하는 「比べて」의 올바른 읽기는?",
+      "options": [
+        "くらべて",
+        "しらべて",
+        "ならべて",
+        "こたえて"
+      ],
+      "answerIndex": 0,
+      "explanation": "11/21, 11/27, 12/07 연속 오답입니다! '比べる(비교하다)' → '比べて(くらべて)' 이번 기회에 완전히 정복합시다!"
+    },
+    {
+      "sourceTag": "🔥 오답 클리닉 5 (11/26 문법Q3 · Q6 오답) · ～ので",
+      "question": "5. [11/26 문법 오답 복습] '약을 먹었으니까 나아질 것 같아요 / 감기에 걸려서 약을 먹었어요'에 알맞은 문장은?",
+      "options": [
+        "薬を飲んだので、よくなると思います。／ 風邪をひいたので、薬を飲みました。",
+        "薬を飲んだまで、よくなると思います。／ 風邪をひくので、薬を飲みました。",
+        "薬を飲んだながら、よくなると思います。／ 風邪をひいてので、薬を飲みました。",
+        "薬を飲んだので、よくなると思います。／ 風邪をひきますので、薬を飲みました。"
+      ],
+      "answerIndex": 0,
+      "explanation": "과거 사실이 이유·원인일 때는 동사 た형 + 「ので」(飲んだので / ひいたので)를 사용합니다."
+    },
+    {
+      "sourceTag": "🔥 오답 클리닉 6 (11/26 단어Q6 · Q10 오답) · びっくりする · よくなる",
+      "question": "6. [11/26 단어 오답 복습] '깜짝 놀라다'와 '(병이) 나아지다, 좋아지다'가 바르게 짝지어진 것은?",
+      "options": [
+        "びっくりする ・ よくなる",
+        "ほっとする ・ わるくなる",
+        "ゆっくりする ・ おわる",
+        "びっくりする ・ だす"
+      ],
+      "answerIndex": 0,
+      "explanation": "'びっくりしました！(깜짝 놀랐어요!)'와 'よくなると思います(나아질 것 같아요)'를 구분해 기억하세요."
+    },
+    {
+      "sourceTag": "🔥 오답 클리닉 7 (11/24 문법Q5 오답) · ～みたいです",
+      "question": "7. [11/24 문법 오답 복습] 회화에서 '~인 것 같아요'를 캐주얼하게 말할 때 '감기에 걸린 것 같아요'는?",
+      "options": [
+        "風邪をひいたみたいです。",
+        "風邪をひいてみたいです。",
+        "風邪をひくみたいです。",
+        "風邪をひいたようですか。"
+      ],
+      "answerIndex": 0,
+      "explanation": "추측 '~인 것 같아요'는 보통형 과거 「ひいた + みたいです」를 씁니다. (ひいてみたい=~해 보고 싶다)"
+    },
+    {
+      "sourceTag": "🔥 오답 클리닉 8 (11/13 단어Q5 · Q10 오답) · 学び直す · 組み合わせる",
+      "question": "8. [11/13 단어 오답 복습] '다시 배우다'와 '조합하다'를 뜻하는 동사의 읽기가 바르게 짝지어진 것은?",
+      "options": [
+        "まなびなおす(学び直す) ・ くみあわせる(組み合わせる)",
+        "ならいなおす(習い直す) ・ つみあわせる(積み合わせる)",
+        "まなびなおす(学び直す) ・ ならべかえる(並べ替える)",
+        "あそびなおす(遊び直す) ・ くみあわせる(組み合わせる)"
+      ],
+      "answerIndex": 0,
+      "explanation": "学び直す(まなびなおす: 다시 배우다), 組み合わせる(くみあわせる: 조합하다)입니다."
+    },
+    {
+      "sourceTag": "🔥 연속 오답 클리닉 9 (11/26 복습Q2 · 11/17 단어Q4·Q10) · 主に · 予告 · 基本形",
+      "question": "9. [연속 오답 복습] 다음 한자 단어 3개의 히라가나 읽기가 모두 바르게 짝지어진 것은?\n「主に ・ 予告 ・ 基本形」",
+      "options": [
+        "おもに ・ よこく ・ きほんけい",
+        "しゅに ・ よこく ・ きほんかた",
+        "おもに ・ ようこく ・ きほんけい",
+        "しゅに ・ よくこく ・ きほんけい"
+      ],
+      "answerIndex": 0,
+      "explanation": "主に(おもに: 주로), 予告(よこく: 예고), 基本形(きほんけい: 기본형)입니다."
+    },
+    {
+      "sourceTag": "🔥 오답 클리닉 10 (11/13 복습Q7·Q8) · ～たことがあります · 2그룹 た形 · 조언",
+      "question": "10. [종합 문법 복습] '다이빙을 해 본 적이 있어요 / 7시에 일어났어요 / 무리하지 않는 게 좋아요'가 모두 바른 것은?",
+      "options": [
+        "ダイビングをしたことがあります。／ 7時に起きた。／ 無理しないほうがいいです。",
+        "ダイビングをするこがあります。／ 7時に起った。／ 無理したないほうがいいです。",
+        "ダイビングをしたことがあります。／ 7時に起いた。／ 無理しないほうがいいです。",
+        "ダイビングをしてことがあります。／ 7時に起きた。／ 無理しなかったほうがいいです。"
+      ],
+      "answerIndex": 0,
+      "explanation": "경험은 「したことがあります」, 2그룹 「起きる」의 た형은 「起きた」, 부정 조언은 「ない형 + ほうがいいです(無理しないほうがいいです)」입니다."
+    }
+  ]
+}
